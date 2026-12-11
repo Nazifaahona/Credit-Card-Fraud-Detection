@@ -47,3 +47,7 @@ Nazifa Tabassum Ahona
 
 Department of Information Technology & Management  
 Daffodil International University
+
+## Project Dashboard Preview
+
+![Credit Card Fraud Detection Dashboard](dashboard-preview.png)
