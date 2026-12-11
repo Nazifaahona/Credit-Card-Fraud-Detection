@@ -50,4 +50,4 @@ Daffodil International University
 
 ## Project Dashboard Preview
 
-![Credit Card Fraud Detection Dashboard](dashboard-preview.png)
+![Credit Card Fraud Detection Dashboard](Screenshot 2026-12-12 023939.png)
